@@ -1,4 +1,4 @@
-<?php $pageTitle = 'Home'; $activePage = 'home'; require __DIR__ . 'header.php'; ?>
+<?php $pageTitle = 'Home'; $activePage = 'home'; require __DIR__ . '/header.php'; ?>
 <section class="hero hero-centered wrap">
   <div class="hero-profile">
     <p class="eyebrow"><span class="status-dot"></span> THIRD-YEAR ENGINEERING STUDENT</p>
@@ -28,4 +28,4 @@
 <section class="contact-strip">
   <div class="wrap contact-strip-inner"><div><p class="eyebrow">LET'S CONNECT</p><h2>Have a project or opportunity in mind?</h2></div><a class="btn btn-light" href="mailto:cgagancshetty@gmail.com">Get in touch ↗</a></div>
 </section>
-<?php require __DIR__ . 'footer.php'; ?>
+<?php require __DIR__ . '/footer.php'; ?>
