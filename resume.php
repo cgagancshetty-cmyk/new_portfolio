@@ -1,4 +1,4 @@
-<?php $pageTitle = 'Resume'; $activePage = 'resume'; require __DIR__ . '/includes/header.php'; ?>
+<?php require_once __DIR__ . '/header.php'; ?>
 <section class="page-intro wrap"><p class="eyebrow">01 / PROFESSIONAL PROFILE</p><div class="page-title-row"><div><h1>My Resume<span>.</span></h1><p>Education, technical skills, projects and achievements.</p></div><div class="button-row"><a class="btn btn-outline" href="assets/Gagan_C_Shetty_Resume.pdf" target="_blank">Original PDF ↗</a><button class="btn btn-primary" onclick="window.print()">Print resume</button></div></div></section>
 <section class="resume-grid wrap">
   <aside class="resume-side">
@@ -23,4 +23,4 @@
     <section class="resume-section"><p class="eyebrow">E — KEY STRENGTHS</p><h2>Strengths</h2><div class="strength-list"><span>Quick Adaptability</span><span>AI-Driven Problem Solver</span><span>Impact-Oriented Builder</span></div></section>
   </div>
 </section>
-<?php require __DIR__ . '/includes/footer.php'; ?>
+<?php require_once __DIR__ . '/footer.php'; ?>
