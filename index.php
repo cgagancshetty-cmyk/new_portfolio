@@ -1,4 +1,4 @@
-<?php $pageTitle = 'Home'; $activePage = 'home'; require __DIR__ . '/includes/header.php'; ?>
+<?php $pageTitle = 'Home'; $activePage = 'home'; require __DIR__ . 'header.php'; ?>
 <section class="hero hero-centered wrap">
   <div class="hero-profile">
     <p class="eyebrow"><span class="status-dot"></span> THIRD-YEAR ENGINEERING STUDENT</p>
