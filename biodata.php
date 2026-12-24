@@ -1,4 +1,4 @@
-<?php $pageTitle = 'Bio-data'; $activePage = 'biodata'; require __DIR__ . '/includes/header.php'; ?>
+<?php require_once __DIR__ . '/header.php'; ?>
 <section class="page-intro wrap"><p class="eyebrow">02 / PERSONAL INFORMATION</p><div class="page-title-row"><div><h1>Bio-data<span>.</span></h1><p>A concise overview of my personal, academic and professional details.</p></div><button class="btn btn-primary" onclick="window.print()">Print bio-data</button></div></section>
 <section class="bio-sheet wrap">
   <div class="bio-top"><img src="assets/images/gagan-profile.jpg" alt="Gagan C Shetty"><div><p class="eyebrow">PERSONAL PROFILE</p><h2>Gagan C Shetty</h2><p>Computer Science Engineer · AI / ML · Full-Stack Developer</p></div></div>
@@ -9,4 +9,4 @@
   <div class="bio-block"><h3>05 <span>Projects &amp; Achievements</span></h3><div class="bio-project"><strong>Elderly Monitoring AI</strong><p>AI-powered real-time monitoring of elderly activity and health patterns, with automated caregiver alerts for falls, irregular movements or distress signals.</p></div><div class="bio-project"><strong>VHeal — Healthcare AI Platform</strong><p>Full-stack AI healthcare assistant offering preliminary triage guidance, NLP-based conversational health queries, frontend UI, backend API support and basic SQL persistence.</p></div><p class="bio-note">Achievement: 6th Place — REVA College Hackathon, Elderly Care track. Certifications and learning: Infosys Springboard Python Fundamentals, IBM SkillBuild AI, GDG On Campus 7-Days Hard Challenge 2.0, and Google Deep Learning (currently pursuing).</p></div>
   <p class="bio-disclaimer">Note: Personal particulars such as date of birth, gender, home address and family details are not included because they were not provided in the supplied resume.</p>
 </section>
-<?php require __DIR__ . '/includes/footer.php'; ?>
+<?php require_once __DIR__ . '/footer.php'; ?>
