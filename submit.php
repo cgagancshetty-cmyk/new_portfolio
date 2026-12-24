@@ -18,7 +18,7 @@ if (!preg_match('/^[0-9+\-\s]{8,16}$/', $fields['phone'])) $errors[] = 'Enter a 
 if ($fields['course'] === '') $errors[] = 'Course / programme is required.';
 if (empty($_POST['confirm'])) $errors[] = 'Please confirm that the information is accurate.';
 function h($v) { return htmlspecialchars($v, ENT_QUOTES, 'UTF-8'); }
-$pageTitle = 'Submission Result'; $activePage = 'registration'; require __DIR__ . '/includes/header.php';
+$pageTitle = 'Submission Result'; $activePage = 'registration'; require __DIR__ . '/header.php';
 ?>
 <section class="page-intro wrap"><p class="eyebrow">FORM SUBMISSION</p><h1><?= $errors ? 'Please review your details.' : 'Application received.' ?><span>.</span></h1></section>
 <section class="result-wrap wrap">
@@ -35,4 +35,4 @@ $pageTitle = 'Submission Result'; $activePage = 'registration'; require __DIR__ 
   </div>
 <?php endif; ?>
 </section>
-<?php require __DIR__ . '/includes/footer.php'; ?>
+<?php require __DIR__ . '/footer.php'; ?>
