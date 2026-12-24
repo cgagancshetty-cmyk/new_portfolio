@@ -1,4 +1,4 @@
-<?php $pageTitle = 'Registration'; $activePage = 'registration'; require __DIR__ . '/includes/header.php'; ?>
+<?php require_once __DIR__ . '/header.php'; ?>
 <section class="page-intro wrap"><p class="eyebrow">03 / ONLINE APPLICATION</p><h1>Registration Form<span>.</span></h1><p>Enter your details and submit to view a formatted application summary.</p></section>
 <section class="form-wrap wrap">
   <form class="registration-form" action="submit.php" method="post" id="registrationForm">
@@ -17,4 +17,4 @@
     <button class="btn btn-primary submit-btn" type="submit">Submit application <span>↗</span></button>
   </form>
 </section>
-<?php require __DIR__ . '/includes/footer.php'; ?>
+<?php require_once __DIR__ . '/footer.php'; ?>
