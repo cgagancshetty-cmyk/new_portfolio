@@ -28,4 +28,4 @@
 <section class="contact-strip">
   <div class="wrap contact-strip-inner"><div><p class="eyebrow">LET'S CONNECT</p><h2>Have a project or opportunity in mind?</h2></div><a class="btn btn-light" href="mailto:cgagancshetty@gmail.com">Get in touch ↗</a></div>
 </section>
-<?php require __DIR__ . '/includes/footer.php'; ?>
+<?php require __DIR__ . 'footer.php'; ?>
